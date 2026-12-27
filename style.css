@@ -947,22 +947,78 @@ background: linear-gradient(
   }
 }
 
-/* MOBILE LOTUS SIZE */
+/* ===== MOBILE LOTUS RESPONSIVE FIX ===== */
 
 @media (max-width: 600px) {
-  .reveal-stage::before,
-  .reveal-stage::after {
-    width: 48px;
-    top: 18%;
+
+  .reveal-stage {
+    overflow: visible;
   }
 
-  .reveal-stage::before {
-    left: 3%;
+  .experience.opened .reveal-stage::before,
+  .experience.opened .reveal-stage::after {
+    position: absolute;
+
+    width: clamp(65px, 19vw, 95px);
+    aspect-ratio: 5 / 4;
+
+    top: 50%;
+
+    opacity: 0;
+    z-index: 2;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    filter: drop-shadow(0 0 7px #ff9fc4aa);
+
+    animation: mobileLotusBloom 3.5s ease 1.8s forwards;
   }
 
-  .reveal-stage::after {
-    right: 3%;
+  .experience.opened .reveal-stage::before {
+    left: 1%;
   }
+
+  .experience.opened .reveal-stage::after {
+    right: 1%;
+    animation-name: mobileLotusBloomRight;
+  }
+
+  @keyframes mobileLotusBloom {
+    0% {
+      opacity: 0;
+      transform: translateY(-50%) scale(.2);
+    }
+
+    60% {
+      opacity: 1;
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateY(-50%) scale(1);
+    }
+  }
+
+  @keyframes mobileLotusBloomRight {
+    0% {
+      opacity: 0;
+      transform: translateY(-50%) scale(.2) scaleX(-1);
+    }
+
+    60% {
+      opacity: 1;
+      transform: translateY(-50%) scale(1.1) scaleX(-1);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateY(-50%) scale(1) scaleX(-1);
+    }
+  }
+
 }
 
 /* ===== REALISTIC LOTUS BLOOM ===== */
