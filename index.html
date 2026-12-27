@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10220f">
+  <title>Velora Creative | A Wedding Invitation Reveal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="experience" id="experience">
+    <div class="background-glow"></div>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <!-- Intro screen -->
+    <section class="welcome" id="welcome">
+      <div class="welcome-ornament">✦ ❧ ✦</div>
+      <p class="welcome-kicker">VELORA CREATIVE PRESENTS</p>
+      <h1>A beautiful<br><em>celebration</em> awaits...</h1>
+      <p class="welcome-subtitle">A little magic. A lifetime of memories.</p>
+      <button class="enter-button" id="enterButton" type="button">
+        <span class="button-flower">✿</span>
+        OPEN YOUR INVITATION
+        <span class="button-arrow">→</span>
+      </button>
+      <p class="sound-note">♪ Turn on your sound for the full experience</p>
+    </section>
+
+    <!-- Poster is behind the two animated doors -->
+    <section class="reveal-stage" id="revealStage" aria-label="Wedding poster reveal">
+      <div class="poster-halo"></div>
+      <div class="poster-card" id="posterCard">
+        <img src="assets/wedding-poster.webp" alt="Velora Creative digital wedding invitations poster">
+      </div>
+      <p class="reveal-caption" id="revealCaption">Your story deserves a beautiful beginning.</p>
+
+      <div class="door door-left" id="leftDoor" aria-hidden="true">
+        <div class="door-inner">
+          <div class="door-top-arch"></div>
+          <div class="door-medallion">🔔</div>
+          <div class="door-pattern"></div>
+          <div class="door-handle"></div>
+          <div class="door-bottom">❧ ✦ ❧</div>
+        </div>
+      </div>
+      <div class="door door-right" id="rightDoor" aria-hidden="true">
+        <div class="door-inner">
+          <div class="door-top-arch"></div>
+          <div class="door-medallion">🔔</div>
+          <div class="door-pattern"></div>
+          <div class="door-handle"></div>
+          <div class="door-bottom">❧ ✦ ❧</div>
+        </div>
+      </div>
+
+      <div class="lotus-blooms" id="lotusBlooms"></div>
+
+<div class="ending-screen" id="endingScreen">
+  <div class="ending-content">
+    <p class="ending-small">MAKE YOUR SPECIAL DAY</p>
+
+    <h1>Beautifully Invited</h1>
+
+    <p class="ending-description">
+      Personalised Wedding Video Invitations
+      <br>
+      Designed Especially for You
+    </p>
+
+    <p class="ending-offer">NOW ACCEPTING ORDERS</p>
+
+    <p class="ending-contact">DM TO ENQUIRE</p>
+
+    <a
+      href="https://www.instagram.com/_velora.creative_/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="ending-brand-link">
+      VELORA CREATIVE
+    </a>
+
+    <p class="ending-tagline">
+      Creative Visuals for Every Brand
+    </p>
+
+    <a
+      href="https://www.instagram.com/_velora.creative_/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="ending-instagram">
+      @_velora.creative_
+    </a>
+  </div>
+</div>
+
+    </section>
+
+    <div class="music-status" id="musicStatus" aria-live="polite">♪ Music is ready</div>
+    <button class="replay-button" id="replayButton" type="button">↻ Replay reveal</button>
+    <audio id="weddingMusic" loop preload="none">
+      <source src="assets/wedding song.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
